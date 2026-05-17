@@ -1,0 +1,20 @@
+# Logs
+logs/*.log
+logs/*.txt
+!logs/.gitkeep
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# PowerShell
+*.ps1xml
+*.pssc
+*.psd1.bak
+
+# VS Code
+.vscode/
+
+# Temporary files
+*.tmp
+*.temp

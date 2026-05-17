@@ -1,0 +1,14 @@
+Relatorio de Disco
+Data: 17/05/2026 20:30
+
+Unidade: C:
+Tamanho total: 237 GB
+Espaco livre: 82 GB
+Espaco usado: 155 GB
+Uso: 65%
+
+Unidade: D:
+Tamanho total: 500 GB
+Espaco livre: 320 GB
+Espaco usado: 180 GB
+Uso: 36%
