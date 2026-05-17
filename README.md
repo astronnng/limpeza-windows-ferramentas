@@ -1,5 +1,11 @@
 # limpeza-windows-ferramentas
 
+![PowerShell](https://img.shields.io/badge/PowerShell-5.1%2B-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011%20%7C%20Server-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+![Licenca MIT](https://img.shields.io/badge/Licenca-MIT-green?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Portf%C3%B3lio-1F6FEB?style=for-the-badge)
+![Automacao](https://img.shields.io/badge/Automacao-Windows-orange?style=for-the-badge)
+
 Toolkit em PowerShell para limpeza, manutencao e geracao de relatorios em maquinas Windows.
 
 ## Descricao
